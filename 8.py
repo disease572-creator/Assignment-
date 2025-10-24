@@ -1,0 +1,6 @@
+ageA = int(input("enter the age of person A:"))
+ageB = int(input("enter the age of person B:"))
+ageC = int(input("enter the age of person C:"))
+ageD = int(input("enter the age of person D:"))
+youngest_age = min(ageA,ageB,ageC,ageD)
+print("the youngest person is", youngest_age,"years old.")
